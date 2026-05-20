@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velocity Spares — Premium Vehicle Parts</title>
+  <meta name="description" content="Premium mobile-first vehicle spare parts e-commerce UI with garage fitment, verified parts, 360 viewer and live location demo." />
+  <link rel="preconnect" href="https://images.pexels.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Velocity Spares home">
+      <span class="brand-mark">VS</span>
+      <span>
+        <strong>Velocity</strong>
+        <small>Spares</small>
+      </span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#garage">My Garage</a>
+      <a href="#categories">Categories</a>
+      <a href="#catalog">Verified Parts</a>
+      <a href="#pdp">360 Viewer</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="ghost-btn small" id="locationBtn" type="button">Live location</button>
+      <button class="cart-btn" type="button" aria-label="Open cart">
+        <span>Cart</span>
+        <b id="cartCount">0</b>
+      </button>
+      <button class="hamburger" id="menuBtn" type="button" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+    <a href="#garage">My Garage</a>
+    <a href="#categories">Categories</a>
+    <a href="#catalog">Verified Parts</a>
+    <a href="#pdp">360 Viewer</a>
+  </nav>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Cyber-mechanic ecommerce interface</p>
+        <h1>Parts that fit. UI that feels like a supercar cockpit.</h1>
+        <p class="hero-lead">A premium spare parts storefront for cars, bikes, trucks and performance builds — designed with verified fitment, touch-first browsing and real automotive photography.</p>
+        <div class="hero-cta">
+          <button class="primary-btn" id="openGarageHero" type="button">Set my vehicle</button>
+          <a class="ghost-btn" href="#catalog">Explore parts</a>
+        </div>
+        <div class="trust-row" aria-label="Store highlights">
+          <span><b>2.4M+</b> fitment records</span>
+          <span><b>24h</b> dispatch</span>
+          <span><b>OEM</b> cross refs</span>
+        </div>
+      </div>
+
+      <div class="hero-stage reveal" aria-label="Automotive hero visual">
+        <div class="hero-photo-wrap">
+          <img class="hero-photo" src="https://images.pexels.com/photos/5308205/pexels-photo-5308205.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Performance car engine bay close-up" />
+          <div class="scan-line" aria-hidden="true"></div>
+          <div class="hero-badge top"><span></span> Verified fitment active</div>
+          <div class="hero-badge bottom">Drag-ready product inspection</div>
+        </div>
+        <div class="exploded-parts" aria-hidden="true">
+          <div class="part-chip p1"><img src="https://images.pexels.com/photos/5121547/pexels-photo-5121547.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" />Timing</div>
+          <div class="part-chip p2"><img src="https://images.pexels.com/photos/13119000/pexels-photo-13119000.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" />Intake</div>
+          <div class="part-chip p3"><img src="https://images.pexels.com/photos/12765661/pexels-photo-12765661.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" />Turbo</div>
+          <div class="part-chip p4"><img src="https://images.pexels.com/photos/13118988/pexels-photo-13118988.jpeg?auto=compress&cs=tinysrgb&w=600" alt="" />DOHC</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="garage-shell reveal" id="garage">
+      <div class="garage-card">
+        <div>
+          <p class="eyebrow">My Garage Filter</p>
+          <h2>Shop only parts guaranteed to fit your build.</h2>
+          <p>Set your vehicle once. The catalog changes instantly with verified-fit badges, OEM references and compatible product groups.</p>
+        </div>
+        <div class="vehicle-token" id="vehicleToken">
+          <span class="car-icon">▰▱▰</span>
+          <div>
+            <small>Active vehicle</small>
+            <strong id="activeVehicle">2024 BMW M4 Competition</strong>
+          </div>
+          <button class="chip-btn" id="openGarage" type="button">Change</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-head reveal">
+        <p class="eyebrow">Kinetic category ribbon</p>
+        <h2>Built for fast browsing on mobile and desktop.</h2>
+      </div>
+      <div class="category-ribbon reveal" aria-label="Product categories">
+        <article class="category-card laser-card" data-category="Brakes">
+          <img src="https://images.pexels.com/photos/13119000/pexels-photo-13119000.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Blue performance engine components" />
+          <span>01</span><h3>Brakes</h3><p>Rotors, pads, calipers and braided lines.</p>
+        </article>
+        <article class="category-card laser-card" data-category="Powertrain">
+          <img src="https://images.pexels.com/photos/5121547/pexels-photo-5121547.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Timing belt and mechanical engine parts" />
+          <span>02</span><h3>Powertrain</h3><p>Timing kits, pulleys, pumps and belts.</p>
+        </article>
+        <article class="category-card laser-card" data-category="Forced Induction">
+          <img src="https://images.pexels.com/photos/12765661/pexels-photo-12765661.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Turbo engine bay parts" />
+          <span>03</span><h3>Forced Induction</h3><p>Turbo kits, intercoolers and boost hardware.</p>
+        </article>
+        <article class="category-card laser-card" data-category="Cooling">
+          <img src="https://images.pexels.com/photos/13118988/pexels-photo-13118988.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Orange engine cover and cooling components" />
+          <span>04</span><h3>Cooling</h3><p>Radiators, fans, hoses and thermostats.</p>
+        </article>
+        <article class="category-card laser-card" data-category="Exhaust">
+          <img src="https://images.pexels.com/photos/9545747/pexels-photo-9545747.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Race engine from driver perspective" />
+          <span>05</span><h3>Exhaust</h3><p>Headers, downpipes, mufflers and sensors.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="catalog section" id="catalog">
+      <div class="fit-banner reveal"><span>✓</span> Displaying parts guaranteed to fit your <strong id="fitBannerVehicle">2024 BMW M4 Competition</strong>.</div>
+      <div class="section-head catalog-head reveal">
+        <div>
+          <p class="eyebrow">Smart Search & PLP</p>
+          <h2>Verified-fit parts, engineered for conversion.</h2>
+        </div>
+        <label class="search-box" aria-label="Search products">
+          <input id="searchInput" type="search" placeholder="Search brakes, turbo, filters..." />
+          <span>⌕</span>
+        </label>
+      </div>
+      <div class="filter-tabs reveal" id="filterTabs" aria-label="Filter categories">
+        <button class="active" data-filter="all" type="button">All</button>
+        <button data-filter="brakes" type="button">Brakes</button>
+        <button data-filter="engine" type="button">Engine</button>
+        <button data-filter="turbo" type="button">Turbo</button>
+        <button data-filter="service" type="button">Service</button>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+    </section>
+
+    <section class="pdp section" id="pdp">
+      <div class="pdp-viewer reveal">
+        <div class="viewer-topline">
+          <span class="verified">✓ Verified Fit</span>
+          <span id="viewerFrameText">Frame 01 / 06</span>
+        </div>
+        <div class="part-viewer" id="partViewer" role="img" aria-label="Touch sensitive 360 part viewer">
+          <img id="viewerImage" src="https://images.pexels.com/photos/5121547/pexels-photo-5121547.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="360 inspection view of performance engine part" draggable="false" />
+          <div class="swipe-hint" id="swipeHint">↔ Swipe to inspect</div>
+        </div>
+        <div class="viewer-actions">
+          <button class="ghost-btn small" id="prevFrame" type="button">Prev</button>
+          <button class="ghost-btn small" id="nextFrame" type="button">Next</button>
+          <button class="primary-btn small" id="zoomViewer" type="button">Macro zoom</button>
+        </div>
+      </div>
+
+      <div class="pdp-info reveal">
+        <p class="eyebrow">Product Detail Page</p>
+        <h2>Competition Timing & Cooling Service Kit</h2>
+        <p class="muted">Includes water pump, timing belt hardware, performance tensioner and OEM-matched seals for tuned street and track builds.</p>
+        <div class="price-row"><strong>$429.00</strong><span>In stock • ships today</span></div>
+        <div class="spec-stack">
+          <details open>
+            <summary>Technical specifications</summary>
+            <dl>
+              <div><dt>Material</dt><dd>Aluminum alloy / reinforced rubber</dd></div>
+              <div><dt>Warranty</dt><dd>24 months</dd></div>
+              <div><dt>Install time</dt><dd>2.5–3.5 hours</dd></div>
+            </dl>
+          </details>
+          <details>
+            <summary>OEM cross references</summary>
+            <dl>
+              <div><dt>BMW</dt><dd>11-51-8-660-581</dd></div>
+              <div><dt>Gates</dt><dd>TCK-WP-PRO-44</dd></div>
+            </dl>
+          </details>
+          <details>
+            <summary>Compatibility log</summary>
+            <dl>
+              <div><dt>2021–2024</dt><dd>BMW M3 / M4 S58</dd></div>
+              <div><dt>2020–2024</dt><dd>Toyota Supra B58 — adapter required</dd></div>
+            </dl>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section service-band reveal">
+      <div>
+        <p class="eyebrow">Live service demo</p>
+        <h2>Find nearby fitment centers with one tap.</h2>
+        <p id="locationOutput">Tap “Live location” to preview browser geolocation UX. It will ask permission only on your device.</p>
+      </div>
+      <button class="primary-btn" id="locationBtnBottom" type="button">Use my location</button>
+    </section>
+  </main>
+
+  <div class="sticky-add" aria-label="Add to cart bar">
+    <div>
+      <small>Selected kit</small>
+      <strong>Competition Service Kit</strong>
+    </div>
+    <button class="primary-btn" id="stickyAdd" type="button">Add to cart — $429</button>
+  </div>
+
+  <aside class="bottom-sheet" id="garageSheet" aria-hidden="true" aria-label="My Garage selector">
+    <div class="sheet-backdrop" data-close-sheet></div>
+    <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="garageTitle">
+      <div class="sheet-grip"></div>
+      <div class="sheet-head">
+        <div>
+          <p class="eyebrow">Thumb-zone garage</p>
+          <h2 id="garageTitle">Select your vehicle</h2>
+        </div>
+        <button class="icon-btn" data-close-sheet type="button" aria-label="Close garage">×</button>
+      </div>
+      <div class="garage-progress" aria-hidden="true"><span id="garageProgress"></span></div>
+      <div class="garage-step" id="garageStep"></div>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <template id="productTemplate">
+    <article class="product-card reveal">
+      <div class="product-media">
+        <img alt="" loading="lazy" />
+        <span class="verified">✓ Verified Fit</span>
+        <button class="quick-add" type="button">Quick add</button>
+      </div>
+      <div class="product-body">
+        <div class="product-meta"><span class="sku"></span><span class="rating"></span></div>
+        <h3></h3>
+        <p></p>
+        <div class="product-foot"><strong></strong><button class="chip-btn" type="button">Details</button></div>
+      </div>
+    </article>
+  </template>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

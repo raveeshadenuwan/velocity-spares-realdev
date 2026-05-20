@@ -1,0 +1,23 @@
+<svg width="900" height="720" viewBox="0 0 900 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="900" height="720" rx="48" fill="url(#bg)"/>
+<ellipse cx="456" cy="462" rx="300" ry="74" fill="#000" opacity=".48" filter="url(#blur)"/>
+<g filter="url(#shadow)">
+<path d="M502 170c116 20 197 133 173 249-26 126-153 204-274 171-83-23-145-87-165-169l101-17c15 43 49 77 94 91 66 20 141-24 157-95 16-71-31-144-102-157-43-8-87 5-119 33l-75-69c54-42 130-55 210-37z" fill="url(#shell)"/>
+<circle cx="469" cy="370" r="128" fill="#10141C" stroke="#00F0FF" stroke-opacity=".4" stroke-width="5"/>
+<circle cx="469" cy="370" r="72" fill="url(#fan)"/>
+<g stroke="#F6FCFF" stroke-opacity=".36" stroke-width="10" stroke-linecap="round">
+<path d="M469 298v144"/><path d="M397 370h144"/><path d="M418 319l102 102"/><path d="M520 319L418 421"/>
+</g>
+<path d="M610 403h130c31 0 57 25 57 57v22H618c-29 0-52-23-52-52 0-15 12-27 27-27h17z" fill="url(#pipe)" stroke="#FF4B00" stroke-opacity=".65" stroke-width="4"/>
+<path d="M242 240h-70c-33 0-60 27-60 60v52h112c29 0 52-23 52-52v-26c0-19-15-34-34-34z" fill="url(#pipe2)" stroke="#00F0FF" stroke-opacity=".35" stroke-width="4"/>
+</g>
+<defs>
+<filter id="blur"><feGaussianBlur stdDeviation="20"/></filter>
+<filter id="shadow" x="60" y="100" width="790" height="560"><feDropShadow dx="0" dy="18" stdDeviation="25" flood-color="#000" flood-opacity=".75"/><feDropShadow dx="0" dy="0" stdDeviation="16" flood-color="#00F0FF" flood-opacity=".25"/></filter>
+<linearGradient id="bg" x1="0" x2="900" y1="0" y2="720"><stop stop-color="#151922"/><stop offset="1" stop-color="#07070A"/></linearGradient>
+<linearGradient id="shell" x1="249" x2="690" y1="175" y2="600"><stop stop-color="#F9FBFF"/><stop offset=".3" stop-color="#687483"/><stop offset=".74" stop-color="#181C25"/><stop offset="1" stop-color="#080A0E"/></linearGradient>
+<radialGradient id="fan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(445 337) rotate(48) scale(120)"><stop stop-color="#F9FDFF"/><stop offset=".42" stop-color="#00F0FF"/><stop offset="1" stop-color="#0C0E13"/></radialGradient>
+<linearGradient id="pipe" x1="570" x2="798" y1="405" y2="485"><stop stop-color="#E8EDF4"/><stop offset="1" stop-color="#1B1F27"/></linearGradient>
+<linearGradient id="pipe2" x1="100" x2="280" y1="230" y2="360"><stop stop-color="#E8EDF4"/><stop offset="1" stop-color="#1B1F27"/></linearGradient>
+</defs>
+</svg>

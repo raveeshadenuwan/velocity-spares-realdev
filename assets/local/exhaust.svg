@@ -1,0 +1,20 @@
+<svg width="900" height="720" viewBox="0 0 900 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="900" height="720" rx="48" fill="url(#bg)"/>
+<ellipse cx="454" cy="470" rx="310" ry="70" fill="#000" opacity=".5" filter="url(#blur)"/>
+<g filter="url(#shadow)">
+<path d="M169 372c76 0 114-88 198-88h155c78 0 111 97 208 97" stroke="url(#pipe)" stroke-width="74" stroke-linecap="round"/>
+<path d="M155 373c77 0 119-95 212-95h157c86 0 119 99 218 99" stroke="#F4FAFF" stroke-opacity=".3" stroke-width="9" stroke-linecap="round"/>
+<rect x="330" y="235" width="230" height="150" rx="75" fill="url(#muffler)" stroke="#00F0FF" stroke-opacity=".4" stroke-width="5"/>
+<circle cx="742" cy="380" r="57" fill="url(#tip)" stroke="#FF4B00" stroke-width="5"/>
+<circle cx="742" cy="380" r="31" fill="#07090E"/>
+<path d="M237 326l-72-80M266 305l-34-100" stroke="#00F0FF" stroke-opacity=".55" stroke-width="13" stroke-linecap="round"/>
+</g>
+<defs>
+<filter id="blur"><feGaussianBlur stdDeviation="19"/></filter>
+<filter id="shadow" x="90" y="160" width="725" height="340"><feDropShadow dx="0" dy="20" stdDeviation="24" flood-color="#000" flood-opacity=".75"/><feDropShadow dx="0" dy="0" stdDeviation="14" flood-color="#FF4B00" flood-opacity=".22"/></filter>
+<linearGradient id="bg" x1="0" x2="900" y1="0" y2="720"><stop stop-color="#151922"/><stop offset="1" stop-color="#06070A"/></linearGradient>
+<linearGradient id="pipe" x1="155" x2="776" y1="270" y2="410"><stop stop-color="#F6FBFF"/><stop offset=".39" stop-color="#6C7784"/><stop offset="1" stop-color="#11151C"/></linearGradient>
+<linearGradient id="muffler" x1="330" x2="560" y1="235" y2="385"><stop stop-color="#F6FAFF"/><stop offset=".36" stop-color="#76818E"/><stop offset="1" stop-color="#171B23"/></linearGradient>
+<linearGradient id="tip" x1="690" x2="800" y1="330" y2="440"><stop stop-color="#F8FCFF"/><stop offset="1" stop-color="#1A1E26"/></linearGradient>
+</defs>
+</svg>
